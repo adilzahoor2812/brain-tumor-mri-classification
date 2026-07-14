@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Large data & models (host separately or use Git LFS)
+dataset/
+# Keep PNG graphs for README
+models/*.keras
+models/best_model.keras
+models/final_model.keras
+!models/*.png
+cleaned/
+
+# Logs & media
+logs/
+*.MP4
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
